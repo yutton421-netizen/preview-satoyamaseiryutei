@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>里山清流亭｜阿久根の1日1組の農家民宿</title>
+<meta name="description" content="里山清流亭は、鹿児島県阿久根市鶴川内にある1日1組の農家民宿です。清流のそばの静かな集落で、ほかの宿泊客と重ならずに過ごせます。朝食のみから体験つきまで選べます。ご予約・お問い合わせはお電話（090-7166-3609）でどうぞ。">
+<meta property="og:title" content="里山清流亭｜阿久根の1日1組の農家民宿">
+<meta property="og:description" content="阿久根の里山を、1日1組でひとりじめ。鹿児島県阿久根市鶴川内、清流のそばの農家民宿です。ご予約・お問い合わせはお電話で。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://images.unsplash.com/photo-1762178904961-a8d9b8c6b159?q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+<meta name="theme-color" content="#14261F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314261F'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23EDF2EE' font-family='serif'%3E里%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;700&amp;family=Noto+Sans+JP:wght@400;500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "農家民宿 里山清流亭",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "鹿児島県",
+    "addressLocality": "阿久根市",
+    "streetAddress": "鶴川内7160"
+  },
+  "telephone": "090-7166-3609"
+}
+</script>
+<style>
+/* ---------- 変数 ---------- */
+:root {
+  /* 色：基調（深い森の緑）＋淡色（水明かり）＋アクセント（稲穂。電話ボタン専用） */
+  --forest: #14261F;
+  --mist: #EDF2EE;
+  --grain: #E2B95C;
+  --forest-soft: rgba(20, 38, 31, .82);
+  --forest-line: rgba(20, 38, 31, .24);
+  --mist-soft: rgba(237, 242, 238, .84);
+  --mist-line: rgba(237, 242, 238, .28);
+
+  /* 書体 */
+  --font-head: "Kaisei Decol", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+
+  /* 文字サイズ（スマホ） */
+  --fs-logo: 64px;
+  --fs-xl: 45px;
+  --fs-l: 32px;
+  --fs-h: 26px;
+  --fs-sub: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+
+  /* 余白 */
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 40px; --s5: 64px; --s6: 96px; --s7: 120px;
+  --gutter: 20px;
+  --section: var(--s6);
+  --container: 1100px;
+
+  --radius: 2px;
+  --photo: saturate(.86) contrast(1.05);
+  --bar: 56px;
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-logo: 88px;
+    --fs-xl: 56px; --fs-l: 40px; --fs-h: 32px; --fs-sub: 24px;
+    --gutter: 40px;
+    --section: var(--s7);
+  }
+}
+@media (min-width: 1024px) {
+  :root { --fs-logo: clamp(80px, 14.5svh, 128px); }
+}
+
+/* ---------- 土台 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--forest);
+  color: var(--forest);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.8;
+  line-break: strict;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, dl, dd, dt, figure { margin: 0; }
+p { text-wrap: pretty; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.section { padding-block: var(--section); }
+.section-light { background: var(--mist); color: var(--forest); }
+.section-dark { background: var(--forest); color: var(--mist); }
+
+.heading {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: var(--fs-h);
+  line-height: 1.4;
+  letter-spacing: .08em;
+}
+.heading .line { display: block; }
+.sublabel {
+  display: block;
+  margin-bottom: var(--s2);
+  font-family: var(--font-head);
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: .08em;
+  opacity: .82;
+}
+.photo {
+  overflow: hidden;
+  background: #2B4337;
+}
+.photo img { height: 100%; object-fit: cover; filter: var(--photo); }
+.nowrap { white-space: nowrap; }
+
+/* 電話ボタン（稲穂色はここだけ） */
+.call-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 12px 24px;
+  border-radius: var(--radius);
+  background: var(--grain);
+  color: var(--forest);
+  font-weight: 500;
+  letter-spacing: .04em;
+  text-decoration: none;
+  transition: background-color .2s ease;
+}
+.call-button:hover { background: #EDCB7C; }
+.call-button:focus-visible { outline-color: var(--mist); }
+.call-button svg { width: 20px; height: 20px; flex: none; }
+
+/* ---------- ヘッダー ---------- */
+.site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(env(safe-area-inset-top) + 8px) var(--gutter) 8px;
+  color: var(--mist);
+}
+.site-name {
+  font-family: var(--font-head);
+  font-size: 16px;
+  letter-spacing: .16em;
+}
+.header-call {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 16px;
+  border: 1px solid var(--mist-line);
+  border-radius: var(--radius);
+  font-size: 16px;
+  text-decoration: none;
+}
+.header-call:hover { border-color: var(--mist); }
+
+/* ---------- ファーストビュー ---------- */
+.hero {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  background: var(--forest);
+  color: var(--mist);
+}
+.hero-photo { position: absolute; inset: 0; }
+.hero-photo img {
+  object-position: 54% 50%;
+  animation: drift 20s ease-out both;
+}
+@keyframes drift { to { transform: scale(1.08); } }
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgba(14, 28, 22, .94) 0%, rgba(14, 28, 22, .78) 32%, rgba(14, 28, 22, 0) 62%),
+    linear-gradient(to right, rgba(14, 28, 22, .58) 0%, rgba(14, 28, 22, 0) 62%),
+    linear-gradient(to bottom, rgba(14, 28, 22, .62) 0, rgba(14, 28, 22, 0) 120px);
+}
+.hero-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s2);
+  width: 100%;
+  padding: 72px var(--gutter) calc(env(safe-area-inset-bottom) + var(--s3));
+}
+.hero-name {
+  align-self: flex-start;
+  writing-mode: vertical-rl;
+  font-family: var(--font-head);
+  font-weight: 400;
+  font-size: min(var(--fs-logo), 8svh);
+  line-height: 1;
+  letter-spacing: .1em;
+  margin-left: -4px;
+  text-shadow: 0 0 40px rgba(14, 28, 22, .5);
+}
+.hero-catch {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(24px, 7.8vw, 32px);
+  line-height: 1.4;
+  letter-spacing: .06em;
+}
+.hero-catch span { display: block; white-space: nowrap; }
+.hero-lead { margin-top: var(--s2); color: var(--mist); }
+.hero-text .call-button { margin-top: var(--s3); width: 100%; }
+
+@media (min-width: 768px) {
+  .hero-name { font-size: min(var(--fs-logo), 9svh); }
+  .hero-catch { font-size: var(--fs-l); }
+  .hero-text .call-button { width: auto; }
+}
+@media (min-width: 1024px) {
+  .hero-name { align-self: auto; font-size: var(--fs-logo); }
+  .hero-photo img { object-position: 50% 60%; }
+  .hero-photo::after {
+    background:
+      linear-gradient(to right, rgba(14, 28, 22, .82) 0%, rgba(14, 28, 22, .6) 38%, rgba(14, 28, 22, 0) 74%),
+      linear-gradient(to top, rgba(14, 28, 22, .7) 0%, rgba(14, 28, 22, 0) 46%),
+      linear-gradient(to bottom, rgba(14, 28, 22, .55) 0, rgba(14, 28, 22, 0) 120px);
+  }
+  .hero-body {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: var(--s5);
+    padding: 96px var(--gutter) var(--s5) clamp(40px, 6vw, 96px);
+  }
+}
+
+/* ---------- 選ばれる理由 ---------- */
+#reason { overflow: hidden; }
+.reason-list { margin-top: var(--s5); display: grid; gap: var(--s5); }
+.reason {
+  display: grid;
+  gap: var(--s3);
+  padding-top: var(--s3);
+  border-top: 1px solid var(--forest-line);
+}
+.reason-visual { aspect-ratio: 3 / 2; }
+.reason-number {
+  font-family: var(--font-head);
+  font-size: var(--fs-l);
+  line-height: 1;
+}
+.reason-title {
+  margin-top: var(--s2);
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: var(--fs-sub);
+  line-height: 1.4;
+  letter-spacing: .08em;
+}
+.reason-text { margin-top: var(--s2); color: var(--forest-soft); }
+.reason-phone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s1);
+  background: var(--forest);
+  color: var(--mist);
+  text-decoration: none;
+  font-family: var(--font-head);
+  letter-spacing: .04em;
+}
+.reason-phone:focus-visible { outline-color: var(--forest); }
+.reason-phone .digits { font-size: clamp(32px, 9.6vw, 45px); line-height: 1.4; white-space: nowrap; }
+.reason-phone:hover .digits { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
+
+@media (min-width: 768px) {
+  .reason-list { gap: var(--s6); }
+  .reason {
+    grid-template-columns: 7fr 5fr;
+    gap: var(--s4);
+    align-items: end;
+    padding-top: 0;
+    border-top: 0;
+  }
+  .reason-copy { padding-top: var(--s3); border-top: 1px solid var(--forest-line); }
+  .reason:nth-child(even) { grid-template-columns: 5fr 7fr; }
+  .reason:nth-child(even) .reason-visual { order: 2; }
+  .reason-phone .digits { font-size: clamp(32px, 4.6vw, 56px); }
+}
+@media (min-width: 1024px) {
+  .reason { gap: var(--s5); }
+  /* 写真を画面の端まで裁ち落とす */
+  .reason-visual { margin-left: calc((100vw - min(100vw, 1180px)) / -2 - var(--gutter)); aspect-ratio: auto; height: clamp(400px, 34vw, 560px); }
+  .reason:nth-child(even) .reason-visual { margin-left: 0; margin-right: calc((100vw - min(100vw, 1180px)) / -2 - var(--gutter)); }
+}
+
+/* ---------- 宿の紹介 ---------- */
+.stay { overflow: hidden; }
+.stay-wide { position: relative; height: 72svh; min-height: 440px; max-height: 800px; }
+.stay-wide img { object-position: 60% 60%; }
+.stay-place {
+  position: absolute;
+  top: var(--s4);
+  right: var(--gutter);
+  writing-mode: vertical-rl;
+  font-family: var(--font-head);
+  font-size: var(--fs-xl);
+  line-height: 1;
+  letter-spacing: .24em;
+  color: var(--mist);
+}
+.stay-wide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--forest) 0, rgba(20, 38, 31, 0) 32%), linear-gradient(to left, rgba(20, 38, 31, .5), rgba(20, 38, 31, 0) 40%);
+}
+.stay-place { z-index: 1; }
+.stay-body { display: grid; gap: var(--s4); padding-block: var(--s4) var(--section); }
+.stay-text { margin-top: var(--s3); color: var(--mist-soft); }
+.stay-text p + p { margin-top: var(--s2); }
+.stay-tall { aspect-ratio: 4 / 5; margin-right: 20%; margin-left: calc(var(--gutter) * -1); }
+.stay-side { aspect-ratio: 4 / 3; margin-left: 20%; margin-right: calc(var(--gutter) * -1); }
+.photo-note { font-size: var(--fs-note); color: var(--mist-soft); }
+@media (min-width: 768px) {
+  .stay-wide { height: 88svh; }
+  .stay-place { top: var(--s5); right: clamp(40px, 6vw, 96px); }
+  .stay-body {
+    grid-template-columns: 5fr 7fr;
+    grid-template-areas: "tall copy" "tall side" "note note";
+    column-gap: var(--s5);
+    align-items: end;
+    padding-top: var(--s5);
+  }
+  .stay-copy { grid-area: copy; align-self: start; }
+  .stay-tall { grid-area: tall; margin: 0; height: 100%; aspect-ratio: auto; min-height: 560px; }
+  .stay-side { grid-area: side; margin: 0; }
+  .photo-note { grid-area: note; }
+}
+
+/* ---------- 宿泊案内 ---------- */
+.hours { margin-top: var(--s5); }
+.hours-row { display: flex; justify-content: space-between; }
+.hours-row > div:last-child { text-align: right; }
+.hours dt { font-size: 16px; line-height: 1.4; }
+.hours dd {
+  font-family: var(--font-head);
+  font-size: var(--fs-xl);
+  line-height: 1.4;
+}
+.hours-band {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  margin-top: var(--s1);
+  /* 夕方から夜、朝へ移る明るさ */
+  background: linear-gradient(to right, #5F7A6B 0%, #14261F 34%, #14261F 66%, #5F7A6B 100%);
+  color: var(--mist);
+  font-family: var(--font-head);
+  font-size: var(--fs-sub);
+  letter-spacing: .08em;
+  border-radius: var(--radius);
+}
+.prices { margin-top: var(--s5); }
+.prices-title {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: var(--fs-sub);
+  line-height: 1.4;
+  letter-spacing: .08em;
+}
+.price-list { margin-top: var(--s3); border-top: 1px solid var(--forest-line); }
+.price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s2);
+  padding-block: var(--s2);
+  border-bottom: 1px solid var(--forest-line);
+}
+.price-row dd {
+  font-family: var(--font-head);
+  font-size: var(--fs-h);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.price-row dd small { font-size: 16px; margin-left: 2px; }
+.price-note { margin-top: var(--s3); color: var(--forest-soft); }
+@media (min-width: 768px) {
+  .hours-band { min-height: 96px; }
+  .prices { display: grid; grid-template-columns: 4fr 8fr; gap: var(--s4); }
+  .price-list { margin-top: 0; }
+  .price-row { padding-block: var(--s3); }
+  .price-row dt { font-size: 16px; }
+}
+
+/* ---------- アクセス ---------- */
+.access-grid { display: grid; gap: var(--s4); }
+.access-list { margin-top: var(--s4); border-top: 1px solid var(--mist-line); }
+.access-list > div { padding-block: var(--s2); border-bottom: 1px solid var(--mist-line); }
+.access-list dt { font-size: var(--fs-note); color: var(--mist-soft); }
+.access-list a { display: inline-flex; align-items: center; min-height: 44px; }
+.phone-link { font-family: var(--font-head); font-size: var(--fs-sub); letter-spacing: .04em; text-decoration: none; }
+.phone-link:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.map { background: #2B4337; aspect-ratio: 1; }
+.map iframe { display: block; width: 100%; height: 100%; border: 0; }
+@media (min-width: 768px) {
+  .map { aspect-ratio: 4 / 3; }
+}
+@media (min-width: 1024px) {
+  .access-grid { grid-template-columns: 5fr 7fr; gap: var(--s5); align-items: end; }
+}
+
+/* ---------- よくある質問 ---------- */
+.faq-grid { display: grid; gap: var(--s4); }
+.faq-list { border-top: 1px solid var(--forest-line); }
+.faq-item { border-bottom: 1px solid var(--forest-line); }
+.faq-question { margin: 0; font: inherit; }
+.faq-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2);
+  width: 100%;
+  min-height: 72px;
+  padding: var(--s2) 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  font-weight: 500;
+  line-height: 1.6;
+  cursor: pointer;
+}
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after {
+  content: "";
+  position: absolute;
+  inset: 7px 0 auto;
+  height: 1px;
+  background: currentColor;
+  transition: transform .25s ease;
+}
+.faq-mark::after { transform: rotate(90deg); }
+.faq-toggle[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 var(--s4) var(--s3) 0; color: var(--forest-soft); }
+@media (min-width: 1024px) {
+  .faq-grid { grid-template-columns: 5fr 7fr; gap: var(--s5); }
+}
+
+/* ---------- 最終CTA ---------- */
+.closing {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 88svh;
+  padding-block: var(--section);
+  overflow: hidden;
+  text-align: center;
+}
+.closing-photo { position: absolute; inset: 0; }
+.closing-photo::after { content: ""; position: absolute; inset: 0; background: rgba(14, 28, 22, .62); }
+.closing .container { position: relative; }
+.closing-catch {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(24px, 7.8vw, 32px);
+  line-height: 1.6;
+  letter-spacing: .08em;
+}
+.closing-catch span { display: block; white-space: nowrap; }
+.closing-text { margin-top: var(--s3); }
+.closing .call-button { margin-top: var(--s4); width: 100%; min-height: 72px; }
+.closing-phone { display: inline-flex; align-items: center; min-height: 48px; margin-top: var(--s2); }
+@media (min-width: 768px) {
+  .closing-catch { font-size: var(--fs-xl); }
+  .closing .call-button { width: auto; min-width: 400px; }
+}
+
+/* ---------- フッター ---------- */
+.site-footer { padding-block: var(--s5) var(--s4); }
+.footer-main { display: grid; gap: var(--s3); }
+.footer-name { font-family: var(--font-head); font-size: var(--fs-sub); letter-spacing: .16em; line-height: 1.4; }
+.footer-address { font-style: normal; }
+.footer-address a { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-notes {
+  margin-top: var(--s4);
+  padding-top: var(--s3);
+  border-top: 1px solid var(--mist-line);
+  font-size: var(--fs-note);
+  color: var(--mist-soft);
+}
+.footer-notes p + p { margin-top: var(--s1); }
+@media (min-width: 768px) {
+  .footer-main { grid-template-columns: 1fr auto; align-items: end; }
+}
+
+/* ---------- スマホの固定バー ---------- */
+.call-bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 10;
+  visibility: hidden;
+  transform: translateY(100%);
+  transition: transform .3s ease, visibility 0s .3s;
+  background: var(--grain);
+}
+.call-bar.is-shown { visibility: visible; transform: none; transition: transform .3s ease; }
+.call-bar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: calc(var(--bar) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  color: var(--forest);
+  font-weight: 500;
+  letter-spacing: .08em;
+  text-decoration: none;
+}
+.call-bar a:focus-visible { outline-offset: -6px; }
+.call-bar svg { width: 20px; height: 20px; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); }
+}
+@media (min-width: 768px) { .call-bar { display: none; } }
+
+/* ---------- 動き（JavaScriptが動くときだけ） ---------- */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: var(--delay, 0s); }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo img { animation: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .call-bar, .call-bar.is-shown, .faq-mark::before, .faq-mark::after { transition: none; }
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <span class="site-name">里山清流亭</span>
+  <a class="header-call" href="tel:09071663609">電話する</a>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero">
+    <div class="hero-photo photo">
+      <img
+        src="https://images.unsplash.com/photo-1762178904961-a8d9b8c6b159?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1762178904961-a8d9b8c6b159?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1762178904961-a8d9b8c6b159?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(orientation: portrait) 150vh, 100vw"
+        width="1600" height="1067" loading="eager" fetchpriority="high"
+        alt="木立のあいだをゆるやかに曲がって流れる清流"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1785899582411-9412fb91ddf6?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="hero-body">
+      <h1 class="hero-name">里山清流亭</h1>
+      <div class="hero-text">
+        <p class="hero-catch"><span>阿久根の里山を、</span><span>1日1組でひとりじめ。</span></p>
+        <p class="hero-lead">阿久根市鶴川内、清流のそばの農家民宿。<br>ご予約はお電話で、宿と直接どうぞ。</p>
+        <a class="call-button" href="tel:09071663609">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          電話で予約・問い合わせる
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-light" id="reason" aria-labelledby="reason-title">
+    <div class="container">
+      <h2 class="heading reveal" id="reason-title"><span class="sublabel" lang="en">Reason</span><span class="line">静かに泊まりたい人へ、</span><span class="line">理由は3つあります。</span></h2>
+      <div class="reason-list">
+
+        <div class="reason">
+          <div class="reason-visual photo reveal">
+            <img
+              src="https://images.unsplash.com/photo-1785899582411-9412fb91ddf6?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1785899582411-9412fb91ddf6?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1785899582411-9412fb91ddf6?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+              sizes="(min-width: 768px) 60vw, 90vw"
+              width="1200" height="900" loading="lazy"
+              alt="川面に若葉の枝が張り出した、人けのない川辺"
+              onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1624337406390-4d00fdd9370e?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+          </div>
+          <div class="reason-copy reveal" style="--delay:.1s">
+            <div class="reason-number" aria-hidden="true">01</div>
+            <h3 class="reason-title">1日1組だから、<br>ほかの客と重ならない</h3>
+            <p class="reason-text">受け入れは1日1組だけです。ほかの宿泊客と顔を合わせることはありません。家族だけ、仲間だけの夜になります。</p>
+          </div>
+        </div>
+
+        <div class="reason">
+          <div class="reason-visual photo reveal">
+            <img
+              src="https://images.unsplash.com/photo-1611843467160-25afb8df1074?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1611843467160-25afb8df1074?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1611843467160-25afb8df1074?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+              sizes="(min-width: 768px) 60vw, 90vw"
+              width="1200" height="800" loading="lazy"
+              alt="畑の土に両手を入れて、野菜の苗を植える手元"
+              onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1774285311895-26a7b05ae139?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+          </div>
+          <div class="reason-copy reveal" style="--delay:.1s">
+            <div class="reason-number" aria-hidden="true">02</div>
+            <h3 class="reason-title">朝食だけでも、<br>体験つきでも</h3>
+            <p class="reason-text">プランは朝食のみから選べます。夕食と朝食、さらに体験を加えることもできます。旅の予定に合わせて決めてください。</p>
+          </div>
+        </div>
+
+        <div class="reason">
+          <a class="reason-visual reason-phone reveal" href="tel:09071663609">
+            <span>里山清流亭</span>
+            <span class="digits">090-7166-3609</span>
+          </a>
+          <div class="reason-copy reveal" style="--delay:.1s">
+            <div class="reason-number" aria-hidden="true">03</div>
+            <h3 class="reason-title">予約サイトを通さず、<br>宿と直接話せる</h3>
+            <p class="reason-text">会員登録も入力フォームもありません。電話1本で宿につながります。気になることは、そのまま聞いてください。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="stay section-dark" id="stay" aria-labelledby="stay-title">
+    <div class="stay-wide photo">
+      <img
+        src="https://images.unsplash.com/photo-1762178905157-e39c31421ac5?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1762178905157-e39c31421ac5?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1762178905157-e39c31421ac5?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="100vw"
+        width="1600" height="1067" loading="lazy"
+        alt="山あいを流れる、底の石まで見える澄んだ川"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1762178904961-a8d9b8c6b159?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+      <span class="stay-place" aria-hidden="true">鶴川内</span>
+    </div>
+    <div class="container stay-body">
+      <div class="stay-copy reveal">
+        <h2 class="heading" id="stay-title"><span class="sublabel" lang="en">Stay</span><span class="line">鶴川内の里山は、</span><span class="line">水の音がすぐそばに。</span></h2>
+        <div class="stay-text">
+          <p>里山清流亭があるのは、阿久根市鶴川内。清流のそばの、静かな集落です。</p>
+          <p>営むのはMOTOグリーンファーム。農家の宿で、里山の一日をそのまま過ごせます。</p>
+        </div>
+      </div>
+      <div class="stay-tall photo reveal">
+        <img
+          src="https://images.unsplash.com/photo-1714999497320-85e99d891946?q=80&amp;w=800&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1714999497320-85e99d891946?q=80&amp;w=600&amp;auto=format&amp;fit=crop 600w, https://images.unsplash.com/photo-1714999497320-85e99d891946?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w"
+          sizes="(min-width: 768px) 460px, 80vw"
+          width="800" height="1200" loading="lazy"
+          alt="苔むした岩のあいだを白く流れ落ちる沢と、芽吹いた枝"
+          onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1624337406390-4d00fdd9370e?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+      </div>
+      <div class="stay-side photo reveal" style="--delay:.1s">
+        <img
+          src="https://images.unsplash.com/photo-1774285311895-26a7b05ae139?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1774285311895-26a7b05ae139?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1774285311895-26a7b05ae139?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+          sizes="(min-width: 768px) 600px, 80vw"
+          width="1200" height="900" loading="lazy"
+          alt="杉山に囲まれた谷に、石垣の棚田が続く里山"
+          onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+      </div>
+      <p class="photo-note">写真は里山と清流のイメージです。</p>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section section-light" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <h2 class="heading reveal" id="guide-title"><span class="sublabel" lang="en">Guide</span><span class="line">15:00から翌朝まで、</span><span class="line">宿にいるのは1組だけ。</span></h2>
+
+      <div class="hours reveal">
+        <dl class="hours-row">
+          <div><dt>チェックイン</dt><dd>15:00</dd></div>
+          <div><dt>チェックアウト</dt><dd>10:00</dd></div>
+        </dl>
+        <p class="hours-band">1日1組</p>
+      </div>
+
+      <div class="prices reveal">
+        <h3 class="prices-title">食事・体験プラン<br>（1人あたり）</h3>
+        <div>
+          <dl class="price-list">
+            <div class="price-row"><dt>朝食のみ</dt><dd>1,000<small>円</small></dd></div>
+            <div class="price-row"><dt>夕食+朝食</dt><dd>6,000<small>円</small></dd></div>
+            <div class="price-row"><dt>夕食+朝食+体験</dt><dd>9,000<small>円〜</small></dd></div>
+          </dl>
+          <p class="price-note">宿泊料を含めた総額と体験の内容は、お電話でお確かめください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-dark" id="access" aria-labelledby="access-title">
+    <div class="container access-grid">
+      <div class="reveal">
+        <h2 class="heading" id="access-title"><span class="sublabel" lang="en">Access</span><span class="line">地図でたどる、</span><span class="line">清流のそばの宿。</span></h2>
+        <dl class="access-list">
+          <div><dt>所在地</dt><dd>鹿児島県阿久根市鶴川内7160</dd></div>
+          <div><dt>電話番号</dt><dd><a class="phone-link" href="tel:09071663609">090-7166-3609</a></dd></div>
+          <div><dt>道案内</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%98%BF%E4%B9%85%E6%A0%B9%E5%B8%82%E9%B6%B4%E5%B7%9D%E5%86%857160" target="_blank" rel="noopener">Googleマップで開く</a></dd></div>
+        </dl>
+      </div>
+      <div class="map">
+        <iframe
+          src="https://maps.google.com/maps?q=%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%98%BF%E4%B9%85%E6%A0%B9%E5%B8%82%E9%B6%B4%E5%B7%9D%E5%86%857160&amp;output=embed"
+          title="里山清流亭（鹿児島県阿久根市鶴川内7160）の地図" width="640" height="480" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-light" id="faq" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <h2 class="heading reveal" id="faq-title"><span class="sublabel" lang="en">Question</span><span class="line">電話の前に、</span><span class="line">気になる3つのこと。</span></h2>
+      <div class="faq-list reveal" style="--delay:.1s">
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればいいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <p class="faq-answer" id="faq-1">お電話でご予約ください。予約サイトを通さず、宿が直接お受けしています。番号は<a class="nowrap" href="tel:09071663609">090-7166-3609</a>です。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="true" aria-controls="faq-2">ほかのお客さんと一緒になりますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <p class="faq-answer" id="faq-2">一緒にはなりません。受け入れを1日1組に限っているためです。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="true" aria-controls="faq-3">料金はいくらですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <p class="faq-answer" id="faq-3">1人あたり朝食のみ1,000円、夕食+朝食6,000円、体験つき9,000円〜です。食事・体験の料金なので、総額はお電話でご確認ください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="closing section-dark" id="contact" aria-labelledby="contact-title">
+    <div class="closing-photo photo">
+      <img
+        src="https://images.unsplash.com/photo-1624337406390-4d00fdd9370e?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1624337406390-4d00fdd9370e?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1624337406390-4d00fdd9370e?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="100vw"
+        width="1600" height="1067" loading="lazy"
+        alt="緑の木立と丸い石のあいだを、絹のように流れる渓流"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1785899582411-9412fb91ddf6?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container">
+      <h2 class="closing-catch reveal" id="contact-title"><span>阿久根の里山を、</span><span>1日1組でひとりじめ。</span></h2>
+      <div class="reveal" style="--delay:.1s">
+        <p class="closing-text">泊まりたい日が決まったら、<br>空いているか聞いてください。</p>
+        <a class="call-button" href="tel:09071663609">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          電話で予約・問い合わせる
+        </a>
+        <br><a class="phone-link closing-phone" href="tel:09071663609">090-7166-3609</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer section-dark">
+  <div class="container">
+    <div class="footer-main">
+      <p class="footer-name">里山清流亭</p>
+      <address class="footer-address">鹿児島県阿久根市鶴川内7160<br><a href="tel:09071663609">090-7166-3609</a></address>
+    </div>
+    <div class="footer-notes">
+      <p>このサイトは里山清流亭の紹介ページです。掲載写真はイメージです。</p>
+      <p>このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+    </div>
+  </div>
+</footer>
+
+<!-- スマホの固定バー -->
+<div class="call-bar" id="call-bar">
+  <a href="tel:09071663609">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+    電話する
+  </a>
+</div>
+
+<script>
+(function () {
+  // アコーディオン（JavaScriptが無効なら答えは開いたまま読める）
+  document.querySelectorAll('.faq-toggle').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    function set(open) {
+      button.setAttribute('aria-expanded', String(open));
+      answer.hidden = !open;
+    }
+    set(false);
+    button.addEventListener('click', function () {
+      set(button.getAttribute('aria-expanded') !== 'true');
+    });
+  });
+
+  var items = document.querySelectorAll('.reveal');
+  var bar = document.getElementById('call-bar');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('is-visible'); });
+    bar.classList.add('is-shown');
+    return;
+  }
+
+  // スクロールに合わせたフェードイン
+  var fade = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      fade.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  items.forEach(function (el) { fade.observe(el); });
+
+  // 固定バーはファーストビューを過ぎてから表示
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-shown', !entries[0].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
